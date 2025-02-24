@@ -1,0 +1,10 @@
+{
+   
+    "name": "jack1",
+    "email": "jhfxzxcxzzje@gmail.com",
+    "isActive": true,
+    "roles": [
+        "QE",
+        "SDET"
+    ]
+}
